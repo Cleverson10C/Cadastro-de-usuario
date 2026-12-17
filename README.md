@@ -5,14 +5,23 @@
 
 ## 📋 Sobre o projeto
 
-Este projeto é um sistema simples de cadastro e login de usuários com interface gráfica, desenvolvido em Python utilizando a biblioteca `customtkinter`.
+O **Cadastro de Usuários** é um projeto didático em Python que demonstra registro e login em uma aplicação desktop.
+
+### Como funciona na prática
+
+1. Na janela, informe um nome de usuário e uma senha de exemplo. O cadastro valida campos vazios e informa se o nome já existe.
+2. Ao entrar, o aplicativo compara as credenciais com as salvas e mostra o resultado na própria janela. Os registros permanecem disponíveis entre execuções.
+
+### Como o projeto é construído
+
+O CustomTkinter compõe a interface e a lógica de cadastro fica em um módulo separado. O protótipo grava as credenciais em texto simples no arquivo local `usuarios.txt`. Use dados de demonstração.
 
 ## ✨ Funcionalidades
 
 - Cadastro de novos usuários
 - Login de usuários existentes
 - Interface gráfica moderna
-- Armazenamento seguro de credenciais
+- Persistência local das credenciais de demonstração
 
 ## 🚀 Como executar
 
