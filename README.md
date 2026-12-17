@@ -43,8 +43,13 @@ O CustomTkinter compõe a interface e a lógica de cadastro fica em um módulo s
 
 ## 🗂️ Estrutura do projeto
 
-- `sistema_login.py`: Script principal do sistema de cadastro e login.
-- `janela_login.py`: Interface gráfica do sistema.
+```text
+Cadastro-de-usuario/
+├── sistema_login.py  # Carrega os cadastros, valida o login e inicia a interface
+├── janela_login.py   # Define a janela e os campos de cadastro e login
+├── usuarios.txt      # Armazena os cadastros de demonstração gerados localmente
+└── README.md         # Documentação do projeto
+```
 
 ## 👨‍💻 Desenvolvedor
 
